@@ -1,0 +1,5 @@
+lightgbm==4.6.0
+numpy==2.4.6
+scikit-learn==1.9.0
+scipy==1.17.1
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.19/llama_cpp_python-0.3.19-cp311-cp311-win_amd64.whl#sha256=6ac5093812742a5b7c6836a7507404be6c143b60aa1281644039256abbbfd12a
